@@ -2,8 +2,7 @@
 """
 VyaparAI — Python API & SQLite persistence server (Slide 11 architecture).
 Serves the static web app and exposes /api/state (GET/POST) backed by SQLite3
-with zero third-party dependencies.
-Run with:
+with zero third-party dependencies. Run with:
     python3 server.py --port 8080
 """
 
